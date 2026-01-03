@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0" version="29.2.9">
+  <diagram id="bV-t57D-_1qZKy4kSmYH" name="Страница-1">
+    <mxGraphModel dx="777" dy="446" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Медицинский специалист" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Запись на приём" vertex="1">
+          <mxGeometry height="80" width="140" x="330" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="6" edge="1" parent="1" source="2" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="5" value="Личные данные пациента">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="450" as="sourcePoint" />
+            <mxPoint x="210" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" edge="1" parent="1" source="3" style="endArrow=classic;html=1;exitX=0.75;exitY=0;entryX=0.25;entryY=1;" target="5" value="Выбор времени и врача">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4626" y="16" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="160" y="450" as="sourcePoint" />
+            <mxPoint x="210" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" edge="1" parent="1" style="endArrow=classic;html=1;exitX=0.25;exitY=1;entryX=0.75;entryY=0;" value="Подтверждённая запись">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2911" y="19" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="369.8384019930936" y="305.8179287435705" as="sourcePoint" />
+            <mxPoint x="251" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" source="5" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="4" value="Уведомление о приёме">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2" y="14" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="160" y="450" as="sourcePoint" />
+            <mxPoint x="210" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

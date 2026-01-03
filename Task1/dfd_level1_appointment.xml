@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0" version="29.2.9">
+  <diagram id="OnkkSNQHcqPxHNxQqy5E" name="Страница-1">
+    <mxGraphModel dx="1127" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Медицинский специалист" vertex="1">
+          <mxGeometry height="60" width="120" x="860" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="P1&lt;br&gt;Принять данные от пациента" vertex="1">
+          <mxGeometry height="60" width="140" x="280" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="P2&lt;br&gt;Проверить доступность врача и времени" vertex="1">
+          <mxGeometry height="60" width="140" x="480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="P3&lt;br&gt;Создать запись на приём" vertex="1">
+          <mxGeometry height="60" width="140" x="680" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="P4&lt;br&gt;Уведомить участников" vertex="1">
+          <mxGeometry height="60" width="140" x="680" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;" value="D1&lt;br&gt;Журнал записей (Excel)" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;" value="D2&lt;br&gt;Медицинская карта (PDF/JPG)" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="2" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="5" value="Личные данные пациента">
+          <mxGeometry height="50" relative="1" width="50" x="-0.25" y="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="5" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="6" value="Запрос на запись">
+          <mxGeometry height="50" relative="1" width="50" y="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="6" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="7" value="Подтверждение доступности">
+          <mxGeometry height="50" relative="1" width="50" y="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="7" style="endArrow=classic;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="9" value="Новая запись">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="7" style="endArrow=classic;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="10" value="Создание/ссылка на карту">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="8" style="endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="3" value="Подтверждение записи">
+          <mxGeometry height="50" relative="1" width="50" x="0.1673" y="2" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" edge="1" parent="1" source="8" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="4" value="Уведомление о приёме">
+          <mxGeometry height="50" relative="1" width="50" x="1" y="63" as="geometry">
+            <mxPoint x="20" y="3" as="offset" />
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" source="9" style="endArrow=classic;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="6" value="Чтение расписания">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="TLS 1.3" vertex="1">
+          <mxGeometry height="20" width="50" x="215" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="TLS 1.3" vertex="1">
+          <mxGeometry height="20" width="50" x="790" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#d5e8d4;strokeColor=#82b366;" value="TLS 1.3" vertex="1">
+          <mxGeometry height="20" width="50" x="790" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="AES-256&lt;br&gt;RBAC" vertex="1">
+          <mxGeometry height="30" width="70" x="490" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#f8cecc;strokeColor=#b85450;" value="AES-256&lt;br&gt;RBAC&lt;br&gt;Аудит" vertex="1">
+          <mxGeometry height="35" width="70" x="490" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аудит действий" vertex="1">
+          <mxGeometry height="20" width="100" x="300" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аудит действий" vertex="1">
+          <mxGeometry height="20" width="100" x="500" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аудит действий" vertex="1">
+          <mxGeometry height="20" width="100" x="700" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аудит действий" vertex="1">
+          <mxGeometry height="20" width="100" x="700" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;fillColor=#fff2cc;strokeColor=#d6b656;" value="Тег: medical-sensitive" vertex="1">
+          <mxGeometry height="20" width="100" x="620" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
