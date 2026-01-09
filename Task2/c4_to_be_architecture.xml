@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0" version="29.2.9">
+  <diagram id="oeIBNhDhDYNlpxKciYXy" name="Страница-1">
+    <mxGraphModel dx="1425" dy="772" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Медицинский&lt;br&gt;специалист" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сотрудник&lt;br&gt;ресепшена" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Кассир" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="BI / ML / AI&lt;br&gt;системы" vertex="1">
+          <mxGeometry height="60" width="120" x="960" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Лаборатория&lt;br&gt;(партнёр)" vertex="1">
+          <mxGeometry height="60" width="120" x="960" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1С:Бухгалтерия" vertex="1">
+          <mxGeometry height="60" width="120" x="960" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;" value="Medikamente Platform&lt;br&gt;(To-Be)" vertex="1">
+          <mxGeometry height="380" width="520" x="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Портал пациента&lt;br&gt;(веб/мобильное приложение)" vertex="1">
+          <mxGeometry height="60" width="180" x="360" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Портал сотрудников" vertex="1">
+          <mxGeometry height="60" width="180" x="360" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Платёжный шлюз" vertex="1">
+          <mxGeometry height="60" width="180" x="360" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CRM" vertex="1">
+          <mxGeometry height="60" width="180" x="600" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="PDS&lt;br&gt;(Personal Data Store)" vertex="1">
+          <mxGeometry height="60" width="180" x="600" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="API Gateway" vertex="1">
+          <mxGeometry height="60" width="180" x="600" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Data Lake&lt;br&gt;(обезличенные данные)" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="AuthZ Service&lt;br&gt;(RBAC/ABAC)" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Сервис уведомлений" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="19" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="130" as="sourcePoint" />
+            <mxPoint x="360" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="230" as="sourcePoint" />
+            <mxPoint x="360" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="330" as="sourcePoint" />
+            <mxPoint x="360" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="430" as="sourcePoint" />
+            <mxPoint x="360" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="130" as="sourcePoint" />
+            <mxPoint x="960" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="230" as="sourcePoint" />
+            <mxPoint x="960" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;" value="HTTPS / TLS">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="330" as="sourcePoint" />
+            <mxPoint x="960" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Все компоненты внутри платформы соответствуют принципам Privacy by Design:&lt;ul&gt;&lt;li&gt;PDS — шифрование, тегирование, RBAC&lt;/li&gt;&lt;li&gt;API Gateway — фильтрация по тегам&lt;/li&gt;&lt;li&gt;Data Lake — только обезличенные данные&lt;/li&gt;&lt;li&gt;AuthZ — централизованный контроль доступа&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="520" x="320" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
